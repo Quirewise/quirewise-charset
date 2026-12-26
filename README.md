@@ -37,4 +37,4 @@ unsupported encodings, invalid sequences and undersized buffers.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Apache-2.0. See [LICENSE](LICENSE).
